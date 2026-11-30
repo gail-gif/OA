@@ -212,6 +212,28 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 .fcard .how{font-size:21px;line-height:1.5;color:#0b4a40;font-weight:500;max-width:880px}
 .angel{position:absolute;right:90px;top:120px;width:640px;height:840px}
 
+
+/* ---------- slide 11: landing page mock ---------- */
+.lp{background:var(--paper);border-radius:22px;overflow:hidden;color:var(--ink);box-shadow:0 18px 40px rgba(0,0,0,.3);display:flex;flex-direction:column}
+.lp .bar{background:var(--mint-2);padding:10px 16px;display:flex;gap:8px;align-items:center}
+.lp .bar i{width:12px;height:12px;border-radius:50%;background:#bfe6dd;display:block}
+.lp .bar span{margin-left:12px;font-size:14px;font-weight:600;color:var(--mute-l);background:#fff;border-radius:6px;padding:4px 14px}
+.lp .hero{background:var(--ink);color:#fff;padding:28px 34px;display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:center}
+.lp .hero .k{font-size:14px;font-weight:800;letter-spacing:3px;color:var(--teal)}
+.lp .hero h4{margin:6px 0 8px;font-size:36px;font-weight:800;line-height:1.1}
+.lp .hero p{margin:0;font-size:16px;color:var(--mute-d);font-weight:500}
+.lp .vid{aspect-ratio:16/10;max-width:100%;border-radius:12px;background:linear-gradient(135deg,#0d443d,#155a51);position:relative;display:flex;align-items:center;justify-content:center}
+.lp .vid b{width:58px;height:58px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center}
+.lp .vid small{position:absolute;right:10px;bottom:8px;font-size:13px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:2px 8px;border-radius:6px}
+.lp .body{padding:24px 34px 28px;display:flex;flex-direction:column;gap:16px}
+.lp .tasks{display:flex;flex-wrap:wrap;gap:8px}
+.lp .tasks span{background:var(--mint);border:1.5px solid #bfe6dd;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+.lp .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lp .stats div{background:var(--mint);border-radius:12px;padding:12px 16px}
+.lp .stats b{display:block;font-size:30px;font-weight:800;color:var(--teal-d)}
+.lp .stats span{font-size:14px;font-weight:600;color:var(--mute-l)}
+.lp .cta{align-self:flex-start;background:var(--gold);border-radius:999px;padding:12px 26px;font-size:17px;font-weight:800}
+.dark .card p.quote{font-size:34px;font-weight:700;color:#fff;line-height:1.3}
 @media (prefers-reduced-motion:reduce){
   .racing .b{animation:none}
   .hand-m,.hand-h,.floaty{animation:none}
@@ -236,7 +258,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 <main class="deck" id="deck">
 
 <!-- 1 · Cover -->
-<section class="frame" aria-label="Slide 1 of 14: How Claude clears our sales admin"><div class="fit"><div class="s light cover">
+<section class="frame" aria-label="Slide 1 of 15: How Claude clears our sales admin"><div class="fit"><div class="s light cover">
   <div class="glow"></div><div class="hill"></div><div class="glow2"></div>
   <div class="eyebrow" style="color:var(--teal-d)">Outsourcing Angel · Our Sales Team</div>
   <h1>How Claude clears our sales admin</h1>
@@ -284,7 +306,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 2 · Efficiency headline -->
-<section class="frame" aria-label="Slide 2 of 14: Efficiency and time saved"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 2 of 15: Efficiency and time saved"><div class="fit"><div class="s dark">
   <div class="eyebrow"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="#02b99f" stroke-width="4"/><path d="M24 13 V24 L32 29" fill="none" stroke="#02b99f" stroke-width="4" stroke-linecap="round"/></svg>Efficiency &amp; time saved</div>
   <p class="lede">Where has Claude helped streamline our usual sales admin, and roughly how much time did it give back to our week?</p>
   <div class="big">
@@ -302,7 +324,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 3 · The 24 skills -->
-<section class="frame" aria-label="Slide 3 of 14: The 24 skills we created"><div class="fit"><div class="s light">
+<section class="frame" aria-label="Slide 3 of 15: The 24 skills we created"><div class="fit"><div class="s light">
   <h2>The 24 skills we created</h2>
   <div class="skills">
     <div class="grp"><div class="gh">1 · Find leads</div>
@@ -316,12 +338,12 @@ tr.sum td{border-bottom:none;color:var(--mint)}
     <div class="grp"><div class="gh">5 · Grow</div>
       <div class="chip">Quarterly Rocks</div><div class="chip">Promo playbook</div><div class="chip">Fractional partner</div></div>
   </div>
-  <div class="basics"><b>+ OA basics</b><span>Our rules, team contacts, links, pricing and quick maths (AUD to PHP, time zones). Every other skill reads it first.</span></div>
+  <div class="basics"><b>+ OA basics</b><span>Our rules, team contacts, links, pricing and quick maths for pricing and time zones. Every other skill reads it first.</span></div>
   <div class="foot"><div class="note">Every skill drafts for us to review. Nothing is sent on its own.</div><div class="tag">Outsourcing Angel</div></div>
 </div></div></section>
 
 <!-- 4 · Racing bars -->
-<section class="frame" aria-label="Slide 4 of 14: Time per task, before and after"><div class="fit"><div class="s dark" id="raceSlide">
+<section class="frame" aria-label="Slide 4 of 15: Time per task, before and after"><div class="fit"><div class="s dark" id="raceSlide">
   <h2 style="color:#fff">Time per task, before and after</h2>
   <div class="legend"><span><i style="background:var(--grey-bar)"></i>Before (by hand)</span><span><i style="background:var(--teal)"></i>After (with Claude)</span></div>
   <div class="race" id="race">
@@ -336,7 +358,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 5 · Steps vs touchpoints -->
-<section class="frame" aria-label="Slide 5 of 14: Manual steps versus our touchpoints"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 5 of 15: Manual steps versus our touchpoints"><div class="fit"><div class="s dark">
   <h2 style="color:#fff">Manual steps versus our touchpoints</h2>
   <table>
     <thead><tr><th style="width:15%">Task</th><th class="c" style="width:9%">Manual steps</th><th style="width:30%">What a manual step looks like</th><th class="c" style="width:10%">Our touchpoints</th><th style="width:36%">What a touchpoint looks like</th></tr></thead>
@@ -353,7 +375,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 6 · Case study -->
-<section class="frame" aria-label="Slide 6 of 14: Case study, from Freedom Audit to proposal"><div class="fit"><div class="s light" style="gap:28px">
+<section class="frame" aria-label="Slide 6 of 15: Case study, from Freedom Audit to proposal"><div class="fit"><div class="s light" style="gap:28px">
   <h2>Case study: from Freedom Audit to proposal</h2>
   <div class="phase">Before · about 2.5 hrs, 32 steps</div>
   <div class="steps">
@@ -370,7 +392,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 7 · What we do with the time -->
-<section class="frame" aria-label="Slide 7 of 14: What we do with 111 extra hours a month"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 7 of 15: What we do with 111 extra hours a month"><div class="fit"><div class="s dark">
   <h2 style="color:#fff">What we do with 111 extra hours a month</h2>
   <div class="split" style="margin-top:8px">
     <div class="clock">
@@ -396,7 +418,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 8 · Client value -->
-<section class="frame" aria-label="Slide 8 of 14: Client value and innovations"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 8 of 15: Client value and innovations"><div class="fit"><div class="s dark">
   <div class="eyebrow"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a13 13 0 0 0-8 23v5h16v-5a13 13 0 0 0-8-23z" fill="none" stroke="#02b99f" stroke-width="4" stroke-linejoin="round"/><path d="M18 40h12" stroke="#02b99f" stroke-width="4" stroke-linecap="round"/></svg>Client value &amp; innovations</div>
   <p class="lede">Have we built or tested anything new that adds value to our clients or our sales process?</p>
   <div class="g3x2">
@@ -405,13 +427,13 @@ tr.sum td{border-bottom:none;color:var(--mint)}
     <div class="card"><h3>A scorecard for every call</h3><p>Client needs, objections, a P.A.I.N. score, a pricing check and coaching notes.</p></div>
     <div class="card"><h3>Old leads talking again</h3><p>Lost deals and BDM leads pulled from HubSpot, with a tailored email for each, 30 at a time.</p></div>
     <div class="card"><h3>The OA Sales Pulse</h3><p>Our sales dashboard. Claude explains the numbers, updates panels and runs a walkthrough.</p></div>
-    <div class="card"><h3>Partner offers ready to sell</h3><p>Fractional partner pricing and commission maths, seasonal promos and Scott's referral intros.</p></div>
+    <div class="card"><h3>WOW outreach for HOT leads</h3><p>A personalised landing page and a short video for each warm lead, made in about 15 minutes.</p></div>
   </div>
   <div class="foot"><div class="note">Next: what our outputs look like.</div><div class="tag">Client value &amp; innovations</div></div>
 </div></div></section>
 
 <!-- 9 · Freedom Plan output -->
-<section class="frame" aria-label="Slide 9 of 14: What our Freedom Plans look like"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 9 of 15: What our Freedom Plans look like"><div class="fit"><div class="s dark">
   <h2 style="color:#fff">What our Freedom Plans look like</h2>
   <div class="thumbs" style="margin-top:6px">
     <div class="mini" aria-label="Freedom Plan cover slide"><div class="in" style="justify-content:center;gap:12px">
@@ -447,7 +469,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 10 · Weekly Sales Update output -->
-<section class="frame" aria-label="Slide 10 of 14: Real output, our weekly Sales Update"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 10 of 15: Real output, our weekly Sales Update"><div class="fit"><div class="s dark">
   <h2 style="color:#fff">Real output: our weekly Sales Update</h2>
   <div class="split" style="grid-template-columns:1.25fr 1fr;margin-top:6px">
     <div class="su" aria-label="Sales Update page for the week of 23 to 27 November">
@@ -472,8 +494,33 @@ tr.sum td{border-bottom:none;color:var(--mint)}
   <div class="foot"><div class="note">Real Sales Update for the week of 23 to 27 November 2026. Client names removed.</div><div class="tag">Client value &amp; innovations</div></div>
 </div></div></section>
 
+<!-- 11 · WOW outreach landing page -->
+<section class="frame" aria-label="Slide 11 of 15: WOW outreach, a landing page for a HOT lead"><div class="fit"><div class="s dark">
+  <h2 style="color:#fff">WOW outreach: a landing page for a HOT lead</h2>
+  <div class="split" style="grid-template-columns:1.25fr 1fr;margin-top:6px">
+    <div class="lp" style="align-self:start" aria-label="Example look of a personalised landing page">
+      <div class="bar"><i></i><i></i><i></i><span>Prepared for [Lead name], [Business]</span></div>
+      <div class="hero">
+        <div><div class="k">OUTSOURCING ANGEL · MADE FOR YOU</div><h4>Get 20 hours of your week back</h4><p>Your General VA, 20 hrs a week, handling the tasks that keep you stuck in the business.</p></div>
+        <div class="vid"><b><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#07302b"/></svg></b><small>0:41</small></div>
+      </div>
+      <div class="body">
+        <div class="tasks"><span>Inbox and calendar</span><span>Client follow-ups</span><span>Invoicing</span><span>Data entry</span><span>Scheduling</span></div>
+        <div class="stats"><div><b class="num">20 hrs</b><span>back every week</span></div><div><b class="num">1,000+</b><span>hours back a year</span></div><div><b class="num">$ · · ·</b><span>their ballpark pricing</span></div></div>
+        <div class="cta">Book your 30-minute Freedom Audit</div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card"><h3>Made in about 15 minutes</h3><p>A personalised page and a 41-second video, built with Claude for one lead.</p></div>
+      <div class="card"><p class="quote">"Looks amazing."</p><p>Ms Linh, on the first sample</p></div>
+      <div class="card"><h3>Next: our 10 warmest leads</h3><p>The same for our warmest BDM and HOT leads, tracking replies and bookings against our usual emails.</p></div>
+    </div>
+  </div>
+  <div class="foot"><div class="note">Example look based on the page we built on 18 November 2026. Lead details removed.</div><div class="tag">Client value &amp; innovations</div></div>
+</div></div></section>
+
 <!-- 11 · Sales Pulse -->
-<section class="frame" aria-label="Slide 11 of 14: Beyond skills, the OA Sales Pulse"><div class="fit"><div class="s light">
+<section class="frame" aria-label="Slide 12 of 15: Beyond skills, the OA Sales Pulse"><div class="fit"><div class="s light">
   <h2>Beyond skills: the OA Sales Pulse</h2>
   <div class="split" style="grid-template-columns:1.35fr 1fr;margin-top:6px">
     <div class="pulse" aria-label="Example look of the Sales Pulse dashboard">
@@ -504,12 +551,12 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 12 · In control -->
-<section class="frame" aria-label="Slide 12 of 14: Faster, and still in our control"><div class="fit"><div class="s dark">
+<section class="frame" aria-label="Slide 13 of 15: Faster, and still in our control"><div class="fit"><div class="s dark">
   <h2 style="color:#fff">Faster, and still in our control</h2>
   <div class="g3" style="margin-top:10px">
     <div class="card" style="padding:38px 38px 44px;gap:16px">
       <svg viewBox="0 0 48 48" width="64" height="64" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="6" fill="none" stroke="#02b99f" stroke-width="4"/><path d="M14 18h20M14 26h14M14 34h8" stroke="#f2b84b" stroke-width="4" stroke-linecap="round"/></svg>
-      <h3>It knows OA</h3><p>OA basics holds our rules, team contacts, links, pricing and AUD to PHP maths. Each of us adds our own name, sign-off and booking link.</p></div>
+      <h3>It knows OA</h3><p>OA basics holds our rules, team contacts, links, pricing and quick maths. Each of us adds our own name, sign-off and booking link.</p></div>
     <div class="card" style="padding:38px 38px 44px;gap:16px">
       <svg viewBox="0 0 48 48" width="64" height="64" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="5" fill="none" stroke="#02b99f" stroke-width="4"/><path d="M8 13l16 13 16-13" fill="none" stroke="#02b99f" stroke-width="4" stroke-linejoin="round"/><circle cx="38" cy="36" r="8" fill="#f2b84b"/></svg>
       <h3>It drafts first</h3><p>Every email lands as a Gmail draft. Nothing is sent unless one of us clearly says "send it".</p></div>
@@ -521,7 +568,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 13 · Honest reflections -->
-<section class="frame" aria-label="Slide 13 of 14: Honest reflections and downsides"><div class="fit"><div class="s light">
+<section class="frame" aria-label="Slide 14 of 15: Honest reflections and downsides"><div class="fit"><div class="s light">
   <div class="eyebrow" style="color:var(--gold-d)"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6L44 41H4z" fill="none" stroke="#b9811a" stroke-width="4" stroke-linejoin="round"/><path d="M24 19v10" stroke="#b9811a" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="35" r="2.6" fill="#b9811a"/></svg>Honest reflections &amp; downsides</div>
   <p class="lede">What hasn't worked well, or where did we run into limits?</p>
   <div class="g3x2">
@@ -536,7 +583,7 @@ tr.sum td{border-bottom:none;color:var(--mint)}
 </div></div></section>
 
 <!-- 14 · Bottom line -->
-<section class="frame" aria-label="Slide 14 of 14: 111 hours back a month, for all of us"><div class="fit"><div class="s finale">
+<section class="frame" aria-label="Slide 15 of 15: 111 hours back a month, for all of us"><div class="fit"><div class="s finale">
   <div class="fcard">
     <div class="eyebrow">The bottom line</div>
     <h2>111 hours back a month, for all of us</h2>
