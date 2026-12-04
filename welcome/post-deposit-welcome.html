@@ -1,0 +1,184 @@
+<title>Welcome to Outsourcing Angel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, tender and reassuring: a new client has just said yes
+   IDEA a personal welcome letter from the team, with the next steps laid out like a route to day one
+   PICTURE the welcome video, large, in a framed player inside the green welcome field
+   COLOUR white ground, brand green #1F8A6D field, slate ink #212B35, mint #7FE0C2 accent, gold #A86A12 for the one thing to prepare
+   TYPE Source Serif 4 display (warm, letter-like) + Inter text
+   LAYOUT laptop: welcome words left, video right in the green field; phone: words, video, then sections stack */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10171d);--ink:light-dark(#212B35,#eef2f3);--soft:light-dark(#5b6673,#a9b4bd);--green:light-dark(#1F8A6D,#1c7a61);--deep:light-dark(#16624d,#0f3d31);--mint:#7FE0C2;--pale:light-dark(#F4F6F6,#18222a);--line:light-dark(#DBE3E6,#2a3640);--gold:light-dark(#A86A12,#e0a94f);--note:light-dark(#fff8ea,#2a2216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(36px,5vw,56px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:21px;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--green);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(36px,5vw,72px))}
+.brand{font-weight:600;font-size:15px;opacity:.9;margin-bottom:28px;display:flex;align-items:center;gap:10px}
+.brand svg{width:28px;height:28px}
+.heroGrid{display:grid;gap:clamp(28px,4vw,56px);align-items:center}
+@media(min-width:900px){.heroGrid{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.lead{font-size:19px;margin-top:20px;max-width:34em}
+.hero .lead{color:#eafff7}
+.video{display:block;position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#26333f,#141c23);box-shadow:0 0 0 8px rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.video svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--mint);display:grid;place-items:center;transition:transform .2s}
+.play svg{width:30px;height:30px;margin-left:5px}
+.video:hover .play,.video:focus-visible .play{transform:scale(1.08)}
+.video:focus-visible{outline:3px solid var(--mint);outline-offset:6px}
+.vcap{position:absolute;left:20px;right:20px;bottom:16px;display:flex;justify-content:space-between;gap:12px;font-size:15px;flex-wrap:wrap}
+.vcap b{font-weight:600}
+.vnote{font-size:14px;margin-top:14px;color:#d8f5ea}
+.vnote a{color:#fff}
+.two{display:grid;gap:clamp(28px,4vw,64px)}
+@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.intro{color:var(--soft);font-size:18px;max-width:32em;margin-top:16px}
+.agenda{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.agenda li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.agenda .ic{width:52px;height:52px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--green)}
+.agenda .ic svg{width:26px;height:26px}
+.agenda p{margin:4px 0 0;color:var(--soft);font-size:16px}
+.prep{background:var(--pale)}
+.card{background:var(--note);border-radius:16px;padding:clamp(22px,3vw,34px);position:relative;border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
+.card .tag{display:inline-block;background:var(--gold);color:#fff;font-size:14px;font-weight:600;border-radius:99px;padding:4px 12px;margin-bottom:14px}
+.lines{margin:22px 0 6px;display:grid;gap:4px}
+.lines div{border-bottom:1.5px solid color-mix(in srgb,var(--gold) 45%,transparent);height:38px;font-family:"Source Serif 4",Georgia,serif;font-size:18px;color:var(--soft);display:flex;align-items:flex-end;padding-bottom:4px}
+.relief{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.relief li{display:flex;gap:12px;align-items:flex-start}
+.relief svg{flex:none;width:22px;height:22px;margin-top:3px;color:var(--green)}
+.extra{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.extra ul{margin:10px 0 0;padding-left:20px;color:var(--soft);font-size:16px}
+.extra li{margin-bottom:6px}
+.route{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:0;position:relative}
+.route li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding-bottom:28px;position:relative}
+.route li::before{content:"";position:absolute;left:27px;top:56px;bottom:0;width:2px;background:var(--line)}
+.route li:last-child::before{display:none}
+.route .n{width:56px;height:56px;border-radius:50%;background:var(--pale);border:2px solid var(--line);display:grid;place-items:center;font:700 22px "Source Serif 4",Georgia,serif;color:var(--green)}
+.route li.now .n{background:var(--green);border-color:var(--green);color:#fff}
+.route .you{display:inline-block;font-size:13px;font-weight:600;color:var(--green);background:color-mix(in srgb,var(--mint) 35%,transparent);border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:3px;font-family:Inter,sans-serif;letter-spacing:0}
+.route p{margin:6px 0 0;color:var(--soft);font-size:16px}
+@media(min-width:960px){.route{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}.route li{grid-template-columns:1fr;gap:14px;padding-bottom:0}.route li::before{left:56px;right:-20px;top:27px;bottom:auto;width:auto;height:2px}}
+.care{display:grid;gap:16px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr))}
+.care div{border-top:3px solid var(--green);padding-top:16px}
+.care p{color:var(--soft);font-size:16px;margin:6px 0 0}
+.close{background:var(--deep);color:#fff;text-align:left}
+.close p{color:#d8f5ea;font-size:19px;max-width:36em;margin-top:16px}
+.sign{font-family:"Source Serif 4",Georgia,serif;font-size:24px;color:#fff;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--mint);color:#0f3d31;font-weight:600;text-decoration:none;border-radius:99px;padding:14px 26px;margin-top:22px;min-height:48px}
+.btn:hover{filter:brightness(1.05)}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}
+</style>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="#7FE0C2" stroke-width="2"/><path d="M8 18c3-6 13-6 16 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="12" r="3" fill="#fff"/></svg>Outsourcing Angel</div>
+    <div class="heroGrid">
+      <div>
+        <h1>Welcome to the Outsourcing Angel family</h1>
+        <p class="lead">Thank you for paying your deposit. This is the first real step to getting time back in your business, and we're so happy you've trusted us with it.</p>
+        <p class="lead">We've recorded a short video so you know exactly what happens next, the one thing to get ready, and how we'll look after you the whole way.</p>
+      </div>
+      <div>
+        <a class="video" href="https://drive.google.com/file/d/1sRN0VFgp5ZqyNm-owBx7oGDSJyul2D4b/view" aria-label="Watch your welcome video (opens Google Drive)">
+          <svg class="scene" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><radialGradient id="glow" cx="50%" cy="48%" r="55%"><stop offset="0" stop-color="#1F8A6D" stop-opacity=".55"/><stop offset="1" stop-color="#1F8A6D" stop-opacity="0"/></radialGradient></defs>
+            <rect width="640" height="360" fill="url(#glow)"/>
+            <g fill="none" stroke="#7FE0C2" stroke-opacity=".22" stroke-width="2">
+              <path d="M40 300 C160 240 220 320 330 260 S520 200 600 230"/>
+              <path d="M40 320 C170 270 240 340 340 285 S520 230 600 255"/>
+            </g>
+            <g fill="#7FE0C2" fill-opacity=".5"><circle cx="78" cy="290" r="6"/><circle cx="210" cy="280" r="6"/><circle cx="330" cy="262" r="6"/><circle cx="460" cy="220" r="6"/><circle cx="590" cy="230" r="8"/></g>
+          </svg>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="#0f3d31"/></svg></span>
+          <span class="vcap"><b>Your welcome video</b><span>About 3 minutes</span></span>
+        </a>
+        <p class="vnote">Press play to watch. If it doesn't open, <a href="https://drive.google.com/file/d/1sRN0VFgp5ZqyNm-owBx7oGDSJyul2D4b/view">use this link</a>.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Your alignment session is where it all comes together</h2>
+      <p class="intro">This is our first proper sit-down together, and the most important conversation of the whole process. Everything that follows, from the candidates we send you to how your angel spends their first week, is built on what we agree here.</p>
+      <p class="intro">Think of it as a relaxed planning chat, not a test. You bring what you know about your business. We bring the questions, the structure and years of doing this with business owners like you.</p>
+    </div>
+    <ol class="agenda">
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><div><h3>We confirm the role</h3><p>Which tasks your angel will take on, the hours you need, and the skills and personality that will suit you and your team.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></span><div><h3>We agree what success looks like</h3><p>What would make you say "this is working" at 30 days, 90 days and beyond, so we're all aiming at the same thing.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span><div><h3>We set up your Freedom Plan</h3><p>Your playbook for the whole relationship. It holds your role, your goals and your delegation list, and it grows with you at every check-in.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band prep">
+  <div class="wrap two">
+    <div>
+      <h2>How to prepare: just one small thing</h2>
+      <p class="intro">We promise this is the easy part. You don't need a polished plan, and you don't need to have it all figured out. That's our job.</p>
+      <ul class="relief">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>No need to have your processes written down.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>No need to know exactly what to delegate.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>We'll work all of that out together, step by step.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Before your session</span>
+      <h3>Write down one or two jobs you'd love off your plate first</h3>
+      <p style="margin-top:10px;color:var(--soft);font-size:16px">The tasks that drain you, keep you up late, or that you keep putting off. That's all the prep you need.</p>
+      <div class="lines" aria-hidden="true"><div>1.</div><div>2.</div></div>
+      <div class="extra">
+        <b>Got an extra five minutes? These help too (all optional)</b>
+        <ul>
+          <li>Jot down what a typical week looks like for you, and where the hours go.</li>
+          <li>Note the tools you use every day: email, calendar, CRM, accounting or project software.</li>
+          <li>Think about the hours and time zone overlap that would suit you best.</li>
+          <li>Ask yourself: what would you do with an extra 10 hours a week?</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Five simple steps from today to your angel's first day</h2>
+    <p class="intro">We walk through every one of them with you.</p>
+    <ol class="route">
+      <li class="now"><span class="n">1</span><div><h3>Alignment session <span class="you">You are here</span></h3><p>We confirm the role, agree what success looks like and set up your Freedom Plan.</p></div></li>
+      <li><span class="n">2</span><div><h3>We find your person</h3><p>Our recruitment team searches and screens, then sends a shortlist of candidate profiles, each with their hourly rate, so you can choose with confidence.</p></div></li>
+      <li><span class="n">3</span><div><h3>Ready for day one</h3><p>A simple checklist: email and calendar access, a password manager to share logins safely, and the chat tool you'll both use.</p></div></li>
+      <li><span class="n">4</span><div><h3>Your first month</h3><p>Plan about 30 minutes a day for the first two weeks to brief your angel. Weeks two and three can feel slower, and that's normal. By week four it starts to click.</p></div></li>
+      <li><span class="n">5</span><div><h3>With you every step</h3><p>Ongoing support and regular check-ins for the whole relationship.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band prep">
+  <div class="wrap">
+    <h2>You'll never be doing this alone</h2>
+    <div class="care">
+      <div><h3>A team behind your angel</h3><p>You'll have a dedicated account manager, plus a team leader supporting your angel day to day.</p></div>
+      <div><h3>Check-ins that keep you on track</h3><p>We sit down with you at day 30, day 90, 6 months and 12 months to review progress and update your Freedom Plan.</p></div>
+      <div><h3>Our fit promise</h3><p>If it's ever not the right fit, we'll find you a replacement at no cost.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band close">
+  <div class="wrap">
+    <h2>We can't wait to see what you'll do with your time back</h2>
+    <p>Have a quick think about those first one or two jobs, and we'll take care of the rest. If you have any questions before your alignment session, just reply to our email. We're always happy to hear from you.</p>
+    <a class="btn" href="https://drive.google.com/file/d/1sRN0VFgp5ZqyNm-owBx7oGDSJyul2D4b/view">Watch your welcome video</a>
+    <div class="sign">With love, the Outsourcing Angel team</div>
+  </div>
+</footer>
