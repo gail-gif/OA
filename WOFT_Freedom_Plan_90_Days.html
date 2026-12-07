@@ -451,8 +451,8 @@ function render() {
   S.push(sec('candidates', 'Your candidates', 'Choosing your Angel', D.candSub,
     `<div class="cands">${D.cands.map((c, i) => `<div class="card cand"><div class="cand-top"><div class="cav">${c.name[0]}</div><div><h3>${esc(c.name)}</h3><div class="csub">${esc(c.tag)}</div></div></div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">${c.badge ? `<span class="pill ${c.badge.startsWith('New') ? 'gold' : ''}">${esc(c.badge)}</span>` : ''}<span class="pill grey">CRM: ${esc(c.crm)}</span></div>
-      <p class="note">${esc(c.desc)}</p><p style="margin-top:10px"><a class="btn small" href="${c.url}" target="_blank" rel="noopener">View ${esc(c.name.split(' ')[0])}’s profile →</a></p>
-      ${chips('cand.' + i, ['Interview', 'Maybe', 'Not for me'])}<label class="field"><span>Notes on ${esc(c.name.split(' ')[0])}</span><textarea data-pk="cand.n${i}" style="min-height:54px" placeholder="What stands out, questions for the interview…"></textarea></label></div>`).join('')}</div>
+      <p class="note">${esc(c.desc)}</p><p style="margin-top:10px"><a class="btn small" href="${c.url}" target="_blank" rel="noopener">View ${esc(c.name)}’s profile →</a></p>
+      ${chips('cand.' + i, ['Interview', 'Maybe', 'Not for me'])}<label class="field"><span>Notes on ${esc(c.name)}</span><textarea data-pk="cand.n${i}" style="min-height:54px" placeholder="What stands out, questions for the interview…"></textarea></label></div>`).join('')}</div>
      <div class="callout">${D.candNote}</div>`));
   S.push(part('Part 2 · The 90-day roadmap'));
   const st = startISO();
