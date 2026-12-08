@@ -77,7 +77,9 @@ Hi {First name},
 
 You tell us what's taking up your time, and we find the right person for you. We handle the searching, screening and onboarding, and we stay behind your Angel with ongoing support.
 
-Got questions? Just hit reply and ask me anything: what an Angel could take on first, what it costs, or how quickly we could get someone started. No question is too small.
+We've also grown beyond virtual assistants. We now help businesses put AI to work too, from AI training for your team to fractional AI support, so you can get more done with the people you already have.
+
+Got questions? Just hit reply and ask me anything: what an Angel or our AI services could take on first, what it costs, or how quickly we could get started. No question is too small.
 
 If it's easier to talk it through, you can grab a time with me here: https://calendly.com/gail-b7d0/freedom-audit-with-gail
 
@@ -115,3 +117,7 @@ Tell Gail, briefly:
 - Who was skipped and why, in groups
 - That the next empty row is {end + 1}
 - Anything to check, such as missing phones or odd deal names
+
+## AI services paragraph
+
+Every draft includes the AI services paragraph from the structure above, word for word. Keep it generic: don't name X100 or any program, and don't add AI features, prices, results or timeframes beyond that paragraph.

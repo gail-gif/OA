@@ -70,7 +70,8 @@ Create a separate draft for each lead (`create_draft`, plain-text `body`, no `re
 - Add a line about their industry where you can tell what it is (real estate: listings and client follow-ups; studio or gym: bookings and member enquiries; bookkeeping: document chasing and data entry; recruitment: candidate follow-ups and scheduling).
 - Always include:
   - What we do: "You tell us what's taking up your time, and we find the right person for you. We handle the searching, screening and onboarding, and we stay behind your Angel with ongoing support."
-  - The questions invite: "Got questions? Just hit reply and ask me anything: what an Angel could take on first, what it costs, or how quickly we could get someone started. No question is too small."
+  - AI services, right after the "What we do" line: "We've also grown beyond virtual assistants. We now help businesses put AI to work too, from AI training for your team to fractional AI support, so you can get more done with the people you already have." Keep it generic: don't name X100 or any program, and don't add AI features, prices, results or timeframes.
+  - The questions invite: "Got questions? Just hit reply and ask me anything: what an Angel or our AI services could take on first, what it costs, or how quickly we could get started. No question is too small."
   - Booking link: https://calendly.com/gail-b7d0/freedom-audit-with-gail
   - Sign-off:
     ```
